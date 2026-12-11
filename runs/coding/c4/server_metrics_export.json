@@ -1,0 +1,4368 @@
+{
+  "schema_version": "1.1",
+  "aiperf_version": "0.14.0",
+  "benchmark_id": "5870b26cb454",
+  "summary": {
+    "endpoints_configured": [
+      "http://127.0.0.1:8000/metrics"
+    ],
+    "endpoints_successful": [
+      "http://127.0.0.1:8000/metrics"
+    ],
+    "start_time": "2026-12-10T15:26:17.100995",
+    "end_time": "2026-12-10T16:36:25.174336",
+    "endpoint_info": {
+      "http://127.0.0.1:8000/metrics": {
+        "total_fetches": 12616,
+        "first_fetch_ns": 1796891174718166875,
+        "last_fetch_ns": 1796895387181932000,
+        "avg_fetch_latency_ms": 2.207999519419784,
+        "unique_updates": 12611,
+        "first_update_ns": 1796891174718166875,
+        "last_update_ns": 1796895386380649917,
+        "duration_seconds": 4211.662483042,
+        "avg_update_interval_ms": 333.9938527392545,
+        "median_update_interval_ms": 333.6784995
+      }
+    },
+    "phase_time_ranges": {
+      "profiling": {
+        "start_ns": 1796891177100995000,
+        "end_ns": 1796895385174336000
+      }
+    }
+  },
+  "metrics_phase": "profiling",
+  "metrics": {
+    "splash_accepted_draft_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 550246.0,
+            "rate": 130.6233194349322
+          }
+        }
+      ]
+    },
+    "splash_admission_held_behind_refusal": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.01442726912405866,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.11924869089012737,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_admission_oldest_wait_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 45408.781454428536,
+            "min": 0.0,
+            "max": 330052.205,
+            "std": 76371.4242364748,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 57346.0301,
+            "p90": 178159.02488,
+            "p95": 221842.97123999996,
+            "p99": 291324.75885200006
+          }
+        }
+      ]
+    },
+    "splash_admission_restoring": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.00015854141894569956,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.012590824050021912,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_admission_suspended": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_admission_waiting_concurrency": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_admission_waiting_memory": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.4700753071739992,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.49912349275123014,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_cache_cold_misses": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 80.0,
+            "rate": 0.01899126128094448
+          }
+        }
+      ]
+    },
+    "splash_cache_deduplicated_kv_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 192.0,
+            "rate": 0.04557902707426675
+          }
+        }
+      ]
+    },
+    "splash_cache_hits": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 9.0,
+            "rate": 0.0021365168941062536
+          }
+        }
+      ]
+    },
+    "splash_cache_lazy_junctions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 13.0,
+            "rate": 0.003086079958153478
+          }
+        }
+      ]
+    },
+    "splash_cache_priority_suspensions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_cache_prompt_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 34375.0,
+            "rate": 8.16030758165583
+          }
+        }
+      ]
+    },
+    "splash_cache_resource_replay_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_cache_resource_resumptions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_cache_resource_suspensions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_cache_reuse_ends": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "reason": "disk_read_failed"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "reason": "kv_without_state"
+          },
+          "stats": {
+            "total": 13.0,
+            "rate": 0.003086079958153478
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "reason": "nothing_matched"
+          },
+          "stats": {
+            "total": 67.0,
+            "rate": 0.015905181322791
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "reason": "prefix_end"
+          },
+          "stats": {
+            "total": 9.0,
+            "rate": 0.0021365168941062536
+          }
+        }
+      ]
+    },
+    "splash_cache_reused_disk_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_cache_reused_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 288.0,
+            "rate": 0.06836854061140012
+          }
+        }
+      ]
+    },
+    "splash_cache_token_hit_ratio": {
+      "type": "gauge",
+      "description": "",
+      "unit": "ratio",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.008643624360166786,
+            "min": 0.008262091916,
+            "max": 0.009160039328,
+            "std": 0.0002628704517984967,
+            "p1": 0.008349358819,
+            "p5": 0.008349358819,
+            "p10": 0.008349358819,
+            "p25": 0.0084623365,
+            "p50": 0.008526175556,
+            "p75": 0.008844549152,
+            "p90": 0.009059019017,
+            "p95": 0.009155098818,
+            "p99": 0.009160039328
+          }
+        }
+      ]
+    },
+    "splash_capacity_failures": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_constraint_mask_overlap_batches": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_constraint_mask_overlap_requests": {
+      "type": "counter",
+      "description": "",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_constraint_mask_residual_wait_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_constraint_mask_target_forward_gpu_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_decode_cycle_milliseconds": {
+      "type": "counter",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 4177650.5199999996,
+            "rate": 991.7356570724195
+          }
+        }
+      ]
+    },
+    "splash_decode_gap_max_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 579.2717471940547,
+            "min": 490.653416,
+            "max": 719.584209,
+            "std": 92.00918902905605,
+            "p1": 490.653416,
+            "p5": 510.024209,
+            "p10": 520.552541,
+            "p25": 520.552541,
+            "p50": 520.552541,
+            "p75": 719.584209,
+            "p90": 719.584209,
+            "p95": 719.584209,
+            "p99": 719.584209
+          }
+        }
+      ]
+    },
+    "splash_decode_gap_p50_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 65.53600000000002,
+            "min": 65.536,
+            "max": 65.536,
+            "std": 1.4211418000959016e-14,
+            "p1": 65.536,
+            "p5": 65.536,
+            "p10": 65.536,
+            "p25": 65.536,
+            "p50": 65.536,
+            "p75": 65.536,
+            "p90": 65.536,
+            "p95": 65.536,
+            "p99": 65.536
+          }
+        }
+      ]
+    },
+    "splash_decode_gap_p99_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 122.61440126833139,
+            "min": 65.536,
+            "max": 131.072,
+            "std": 21.972357289133758,
+            "p1": 65.536,
+            "p5": 65.536,
+            "p10": 65.536,
+            "p25": 131.072,
+            "p50": 131.072,
+            "p75": 131.072,
+            "p90": 131.072,
+            "p95": 131.072,
+            "p99": 131.072
+          }
+        }
+      ]
+    },
+    "splash_decode_gaps": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 243032.0,
+            "rate": 57.69355264538123
+          }
+        }
+      ]
+    },
+    "splash_decode_output_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 793388.0,
+            "rate": 188.34298506457472
+          }
+        }
+      ]
+    },
+    "splash_decode_tokens_per_second": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 148.05405801058265,
+            "min": 139.5522293,
+            "max": 153.0511213,
+            "std": 3.9363917796648527,
+            "p1": 139.825121566,
+            "p5": 140.89202045000002,
+            "p10": 142.00335751999998,
+            "p25": 144.96055769999998,
+            "p50": 148.6708459,
+            "p75": 151.8650558,
+            "p90": 152.55258618,
+            "p95": 152.74277873,
+            "p99": 152.993202048
+          }
+        }
+      ]
+    },
+    "splash_decode_wall_milliseconds": {
+      "type": "counter",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 4155438.1500000004,
+            "rate": 986.462645543182
+          }
+        }
+      ]
+    },
+    "splash_disk_capacity_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 34359738368.0,
+            "min": 34359738368.0,
+            "max": 34359738368.0,
+            "std": 0.0,
+            "p1": 34359738368.0,
+            "p5": 34359738368.0,
+            "p10": 34359738368.0,
+            "p25": 34359738368.0,
+            "p50": 34359738368.0,
+            "p75": 34359738368.0,
+            "p90": 34359738368.0,
+            "p95": 34359738368.0,
+            "p99": 34359738368.0
+          }
+        }
+      ]
+    },
+    "splash_disk_limit_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 34359738368.0,
+            "min": 34359738368.0,
+            "max": 34359738368.0,
+            "std": 0.0,
+            "p1": 34359738368.0,
+            "p5": 34359738368.0,
+            "p10": 34359738368.0,
+            "p25": 34359738368.0,
+            "p50": 34359738368.0,
+            "p75": 34359738368.0,
+            "p90": 34359738368.0,
+            "p95": 34359738368.0,
+            "p99": 34359738368.0
+          }
+        }
+      ]
+    },
+    "splash_disk_quota_given_up": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "kind": "kv_copies"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "kind": "state_copies"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "kind": "states"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "kind": "states_in_use"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "kind": "window_parts"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_disk_read_bytes": {
+      "type": "counter",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 3515961344.0,
+            "rate": 834656.7567200589
+          }
+        }
+      ]
+    },
+    "splash_disk_spilled_kv_read_bytes": {
+      "type": "counter",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 2033304000.0,
+            "rate": 482687.59409486916
+          }
+        }
+      ]
+    },
+    "splash_disk_used_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 6063198574.5782,
+            "min": 4380327936.0,
+            "max": 7536214016.0,
+            "std": 944600483.8053263,
+            "p1": 4504584192.0,
+            "p5": 4773806080.0,
+            "p10": 4877352960.0,
+            "p25": 5314871296.0,
+            "p50": 5789057024.0,
+            "p75": 7147388928.0,
+            "p90": 7477133312.0,
+            "p95": 7497842688.0,
+            "p99": 7518552064.0
+          }
+        }
+      ]
+    },
+    "splash_disk_volume_available_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 240398367186.09656,
+            "min": 238803488768.0,
+            "max": 242239537152.0,
+            "std": 1034247375.1922748,
+            "p1": 238821486592.0,
+            "p5": 238838341632.0,
+            "p10": 238873530368.0,
+            "p25": 239196717056.0,
+            "p50": 240681762816.0,
+            "p75": 241234976768.0,
+            "p90": 241706000384.0,
+            "p95": 241842962432.0,
+            "p99": 242121621504.0
+          }
+        }
+      ]
+    },
+    "splash_disk_weights_read_bytes": {
+      "type": "counter",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 2797775147928.0,
+            "rate": 664165985.4954218
+          }
+        }
+      ]
+    },
+    "splash_disk_write_budget_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_disk_writes_gated": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "budget"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "closed"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "no"
+          },
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_disk_written_bytes": {
+      "type": "counter",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 3155886080.0,
+            "rate": 749178.2139771956
+          }
+        }
+      ]
+    },
+    "splash_disk_written_last_day_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 6063198574.5782,
+            "min": 4380327936.0,
+            "max": 7536214016.0,
+            "std": 944600483.8053263,
+            "p1": 4504584192.0,
+            "p5": 4773806080.0,
+            "p10": 4877352960.0,
+            "p25": 5314871296.0,
+            "p50": 5789057024.0,
+            "p75": 7147388928.0,
+            "p90": 7477133312.0,
+            "p95": 7497842688.0,
+            "p99": 7518552064.0
+          }
+        }
+      ]
+    },
+    "splash_disk_written_last_hour_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 2241347486.592152,
+            "min": 1407188992.0,
+            "max": 3096805376.0,
+            "std": 404798963.4481429,
+            "p1": 1531445248.0,
+            "p5": 1800667136.0,
+            "p10": 1892253696.0,
+            "p25": 1925185536.0,
+            "p50": 2078638080.0,
+            "p75": 2620489728.0,
+            "p90": 2931130368.0,
+            "p95": 3013967872.0,
+            "p99": 3096805376.0
+          }
+        }
+      ]
+    },
+    "splash_draft_acceptance_ratio": {
+      "type": "gauge",
+      "description": "",
+      "unit": "ratio",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.6594449204596513,
+            "min": 0.6505233028,
+            "max": 0.6670694463,
+            "std": 0.004112746541753101,
+            "p1": 0.6509559694520001,
+            "p5": 0.65274223349,
+            "p10": 0.6539555561,
+            "p25": 0.65615083795,
+            "p50": 0.6597207695,
+            "p75": 0.6622343893,
+            "p90": 0.66534547854,
+            "p95": 0.66590465071,
+            "p99": 0.66674610763
+          }
+        }
+      ]
+    },
+    "splash_draft_context_avoided_rows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 992.0,
+            "rate": 0.23549163988371152
+          }
+        }
+      ]
+    },
+    "splash_draft_context_materialization_rows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 31424.0,
+            "rate": 7.459767431154991
+          }
+        }
+      ]
+    },
+    "splash_draft_context_prompt_end_rows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 1671.0,
+            "rate": 0.3966799700057278
+          }
+        }
+      ]
+    },
+    "splash_draft_state_resets": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 81.0,
+            "rate": 0.019228652046956285
+          }
+        }
+      ]
+    },
+    "splash_draft_state_restore_skipped": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 1.0,
+            "rate": 0.000237390766011806
+          }
+        }
+      ]
+    },
+    "splash_drafted_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 778475.0,
+            "rate": 184.80277657104065
+          }
+        }
+      ]
+    },
+    "splash_frontend_active": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.00015854141894569956,
+            "min": 0.0,
+            "max": 2.0,
+            "std": 0.01780681998256283,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_frontend_waiting": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_grammar_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 0
+          },
+          "buckets": {
+            "0.001": 0,
+            "0.005": 0,
+            "0.01": 0,
+            "0.025": 0,
+            "0.05": 0,
+            "0.1": 0,
+            "0.25": 0,
+            "0.5": 0,
+            "1": 0,
+            "2.5": 0,
+            "5": 0,
+            "10": 0,
+            "30": 0,
+            "60": 0,
+            "120": 0,
+            "300": 0,
+            "900": 0,
+            "1800": 0,
+            "+Inf": 0
+          }
+        }
+      ]
+    },
+    "splash_http_request_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 14616.455684079949,
+            "avg": 164.2298391469657,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 3.469811611221355,
+            "p1_estimate": 2.55843098822203,
+            "p5_estimate": 7.787676551377013,
+            "p10_estimate": 10.695088187205057,
+            "p25_estimate": 17.832953105120644,
+            "p50_estimate": 35.77223509413411,
+            "p75_estimate": 101.92014731553569,
+            "p90_estimate": 361.61066287047004,
+            "p95_estimate": 686.9180420633304,
+            "p99_estimate": 1925.4525615699652
+          },
+          "buckets": {
+            "0.001": 0,
+            "0.005": 0,
+            "0.01": 0,
+            "0.025": 0,
+            "0.05": 0,
+            "0.1": 0,
+            "0.25": 0,
+            "0.5": 0,
+            "1": 0,
+            "2.5": 1,
+            "5": 2,
+            "10": 7,
+            "30": 38,
+            "60": 56,
+            "120": 70,
+            "300": 78,
+            "900": 85,
+            "1800": 87,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_http_ttft_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 2085.778439453963,
+            "avg": 23.43571280285352,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 0.49514454147288556,
+            "p1_estimate": 0.12223181545632172,
+            "p5_estimate": 0.16970124986583807,
+            "p10_estimate": 0.2162898371964662,
+            "p25_estimate": 0.3189494870130061,
+            "p50_estimate": 0.80971023393923,
+            "p75_estimate": 13.917184362881926,
+            "p90_estimate": 56.52737983048947,
+            "p95_estimate": 135.04870066496045,
+            "p99_estimate": 296.5588003143155
+          },
+          "buckets": {
+            "0.001": 0,
+            "0.005": 0,
+            "0.01": 0,
+            "0.025": 0,
+            "0.05": 0,
+            "0.1": 0,
+            "0.25": 14,
+            "0.5": 37,
+            "1": 48,
+            "2.5": 57,
+            "5": 60,
+            "10": 63,
+            "30": 75,
+            "60": 81,
+            "120": 84,
+            "300": 88,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_image_arena_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_image_cached_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_image_embedding_evictions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_image_embedding_reuses": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_image_encodes": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_images_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 0.0004565060226013884,
+            "avg": 5.129281152824589e-06,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 1.083703143943464e-07,
+            "p1_estimate": 0.0,
+            "p5_estimate": 0.0,
+            "p10_estimate": 0.0,
+            "p25_estimate": 6.767431996890045e-07,
+            "p50_estimate": 3.2125675898494754e-06,
+            "p75_estimate": 9.539225471227393e-06,
+            "p90_estimate": 1.3335220200054143e-05,
+            "p95_estimate": 1.4600551776329726e-05,
+            "p99_estimate": 1.5612817037350196e-05
+          },
+          "buckets": {
+            "0.001": 89,
+            "0.005": 89,
+            "0.01": 89,
+            "0.025": 89,
+            "0.05": 89,
+            "0.1": 89,
+            "0.25": 89,
+            "0.5": 89,
+            "1": 89,
+            "2.5": 89,
+            "5": 89,
+            "10": 89,
+            "30": 89,
+            "60": 89,
+            "120": 89,
+            "300": 89,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_info": {
+      "type": "gauge",
+      "description": "Splash runtime metrics.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "runtime": "native"
+          },
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_itl_p50_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 19.068735793911692,
+            "min": 4.802317625,
+            "max": 25.660125,
+            "std": 5.643990278144209,
+            "p1": 4.925583429,
+            "p5": 7.0127320243,
+            "p10": 8.894525001200002,
+            "p25": 17.67820833,
+            "p50": 19.64630533,
+            "p75": 24.264771,
+            "p90": 25.08725,
+            "p95": 25.240083,
+            "p99": 25.4385835
+          }
+        }
+      ]
+    },
+    "splash_itl_p95_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 51.95328679292271,
+            "min": 23.739584,
+            "max": 64.299125,
+            "std": 11.273875951054421,
+            "p1": 25.0485,
+            "p5": 26.42225,
+            "p10": 27.736375000000002,
+            "p25": 51.922042,
+            "p50": 55.529375,
+            "p75": 59.6430625,
+            "p90": 61.344292,
+            "p95": 62.003958,
+            "p99": 63.329792
+          }
+        }
+      ]
+    },
+    "splash_kv_active_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1336019857.198573,
+            "min": 0.0,
+            "max": 2532311040.0,
+            "std": 591009973.4919643,
+            "p1": 271319040.0,
+            "p5": 452198400.0,
+            "p10": 633077760.0,
+            "p25": 723517440.0,
+            "p50": 1356595200.0,
+            "p75": 1935933440.0,
+            "p90": 2080112640.0,
+            "p95": 2260992000.0,
+            "p99": 2532311040.0
+          }
+        }
+      ]
+    },
+    "splash_kv_allocated_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1366656105.9310346,
+            "min": 547880960.0,
+            "max": 2537553920.0,
+            "std": 559765932.3467531,
+            "p1": 547880960.0,
+            "p5": 638320640.0,
+            "p10": 638320640.0,
+            "p25": 819200000.0,
+            "p50": 1361838080.0,
+            "p75": 1941176320.0,
+            "p90": 2085355520.0,
+            "p95": 2266234880.0,
+            "p99": 2537553920.0
+          }
+        }
+      ]
+    },
+    "splash_kv_extent_allocate_max_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 12.603583000000004,
+            "min": 12.603583,
+            "max": 12.603583,
+            "std": 3.552854500239754e-15,
+            "p1": 12.603583,
+            "p5": 12.603583,
+            "p10": 12.603583,
+            "p25": 12.603583,
+            "p50": 12.603583,
+            "p75": 12.603583,
+            "p90": 12.603583,
+            "p95": 12.603583,
+            "p99": 12.603583
+          }
+        }
+      ]
+    },
+    "splash_kv_extent_allocations": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 85.0,
+            "rate": 0.020178215111003508
+          }
+        }
+      ]
+    },
+    "splash_kv_extent_compact_max_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 3.66874995973048,
+            "min": 3.184625,
+            "max": 4.664833,
+            "std": 0.49369843009161846,
+            "p1": 3.184625,
+            "p5": 3.184625,
+            "p10": 3.184625,
+            "p25": 3.184625,
+            "p50": 3.184625,
+            "p75": 4.171334,
+            "p90": 4.171334,
+            "p95": 4.171334,
+            "p99": 4.171334
+          }
+        }
+      ]
+    },
+    "splash_kv_extent_compactions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 107.0,
+            "rate": 0.02540081196326324
+          }
+        }
+      ]
+    },
+    "splash_kv_extent_release_max_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 5.5229170000000005,
+            "min": 5.522917,
+            "max": 5.522917,
+            "std": 8.882136250599385e-16,
+            "p1": 5.522917,
+            "p5": 5.522917,
+            "p10": 5.522917,
+            "p25": 5.522917,
+            "p50": 5.522917,
+            "p75": 5.522917,
+            "p90": 5.522917,
+            "p95": 5.522917,
+            "p99": 5.522917
+          }
+        }
+      ]
+    },
+    "splash_kv_extent_releases": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 84.0,
+            "rate": 0.0199408243449917
+          }
+        }
+      ]
+    },
+    "splash_kv_extents_active": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 15.211811335711454,
+            "min": 0.0,
+            "max": 33.0,
+            "std": 7.244074576279706,
+            "p1": 3.0,
+            "p5": 5.0,
+            "p10": 7.0,
+            "p25": 8.0,
+            "p50": 15.0,
+            "p75": 22.0,
+            "p90": 25.0,
+            "p95": 28.0,
+            "p99": 31.0
+          }
+        }
+      ]
+    },
+    "splash_kv_free_allocated_pages": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 388.035037653587,
+            "min": 256.0,
+            "max": 768.0,
+            "std": 104.61164392713135,
+            "p1": 256.0,
+            "p5": 256.0,
+            "p10": 256.0,
+            "p25": 301.0,
+            "p50": 381.0,
+            "p75": 458.0,
+            "p90": 501.0,
+            "p95": 541.2999999999993,
+            "p99": 757.0
+          }
+        }
+      ]
+    },
+    "splash_kv_pages_active": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 3371.1365041617123,
+            "min": 0.0,
+            "max": 8092.0,
+            "std": 2088.7767884413056,
+            "p1": 133.14,
+            "p5": 356.0,
+            "p10": 735.0,
+            "p25": 1555.0,
+            "p50": 3155.0,
+            "p75": 5248.5,
+            "p90": 6116.6,
+            "p95": 7024.299999999999,
+            "p99": 7819.580000000002
+          }
+        }
+      ]
+    },
+    "splash_kv_pages_allocated": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 4222.102576298058,
+            "min": 1792.0,
+            "max": 8704.0,
+            "std": 1770.5519254627839,
+            "p1": 1792.0,
+            "p5": 2048.0,
+            "p10": 2048.0,
+            "p25": 2560.0,
+            "p50": 4096.0,
+            "p75": 5888.0,
+            "p90": 6656.0,
+            "p95": 7424.0,
+            "p99": 8192.0
+          }
+        }
+      ]
+    },
+    "splash_kv_pages_cache": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 3829.454776060246,
+            "min": 1276.0,
+            "max": 8089.0,
+            "std": 1763.8718551394934,
+            "p1": 1365.0,
+            "p5": 1594.7,
+            "p10": 1762.0,
+            "p25": 2113.0,
+            "p50": 3674.0,
+            "p75": 5378.0,
+            "p90": 6240.200000000001,
+            "p95": 7137.0,
+            "p99": 7815.720000000001
+          }
+        }
+      ]
+    },
+    "splash_kv_pages_moved": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 11882.0,
+            "rate": 2.8206770817522786
+          }
+        }
+      ]
+    },
+    "splash_kv_reclaimable_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 8490535.571938168,
+            "min": 5242880.0,
+            "max": 95682560.0,
+            "std": 16828312.83290345,
+            "p1": 5242880.0,
+            "p5": 5242880.0,
+            "p10": 5242880.0,
+            "p25": 5242880.0,
+            "p50": 5242880.0,
+            "p75": 5242880.0,
+            "p90": 5242880.0,
+            "p95": 5242880.0,
+            "p99": 95682560.0
+          }
+        }
+      ]
+    },
+    "splash_kv_spill_converted": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 1.0,
+            "rate": 0.000237390766011806
+          }
+        }
+      ]
+    },
+    "splash_loop_max_tick_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 489.03250000000014,
+            "min": 489.0325,
+            "max": 489.0325,
+            "std": 1.1369134400767212e-13,
+            "p1": 489.0325,
+            "p5": 489.0325,
+            "p10": 489.0325,
+            "p25": 489.0325,
+            "p50": 489.0325,
+            "p75": 489.0325,
+            "p90": 489.0325,
+            "p95": 489.0325,
+            "p99": 489.0325
+          }
+        }
+      ]
+    },
+    "splash_loop_tick_host_max_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 33.05369721212842,
+            "min": 18.6395,
+            "max": 36.887833,
+            "std": 2.51598601420111,
+            "p1": 31.412459,
+            "p5": 31.412459,
+            "p10": 31.412459,
+            "p25": 31.412459,
+            "p50": 31.412459,
+            "p75": 36.887833,
+            "p90": 36.887833,
+            "p95": 36.887833,
+            "p99": 36.887833
+          }
+        }
+      ]
+    },
+    "splash_loop_tick_host_p99_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.5120000000000001,
+            "min": 0.512,
+            "max": 0.512,
+            "std": 1.110267031324923e-16,
+            "p1": 0.512,
+            "p5": 0.512,
+            "p10": 0.512,
+            "p25": 0.512,
+            "p50": 0.512,
+            "p75": 0.512,
+            "p90": 0.512,
+            "p95": 0.512,
+            "p99": 0.512
+          }
+        }
+      ]
+    },
+    "splash_memory_account_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "embeddings",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "embeddings",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "embeddings",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "experts",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 17042511120.0,
+            "min": 17042511120.0,
+            "max": 17042511120.0,
+            "std": 0.0,
+            "p1": 17042511120.0,
+            "p5": 17042511120.0,
+            "p10": 17042511120.0,
+            "p25": 17042511120.0,
+            "p50": 17042511120.0,
+            "p75": 17042511120.0,
+            "p90": 17042511120.0,
+            "p95": 17042511120.0,
+            "p99": 17042511120.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "experts",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 17042511120.0,
+            "min": 17042511120.0,
+            "max": 17042511120.0,
+            "std": 0.0,
+            "p1": 17042511120.0,
+            "p5": 17042511120.0,
+            "p10": 17042511120.0,
+            "p25": 17042511120.0,
+            "p50": 17042511120.0,
+            "p75": 17042511120.0,
+            "p90": 17042511120.0,
+            "p95": 17042511120.0,
+            "p99": 17042511120.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "experts",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 17042511120.0,
+            "min": 17042511120.0,
+            "max": 17042511120.0,
+            "std": 0.0,
+            "p1": 17042511120.0,
+            "p5": 17042511120.0,
+            "p10": 17042511120.0,
+            "p25": 17042511120.0,
+            "p50": 17042511120.0,
+            "p75": 17042511120.0,
+            "p90": 17042511120.0,
+            "p95": 17042511120.0,
+            "p99": 17042511120.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "fixed",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 5613926400.0,
+            "min": 5613926400.0,
+            "max": 5613926400.0,
+            "std": 0.0,
+            "p1": 5613926400.0,
+            "p5": 5613926400.0,
+            "p10": 5613926400.0,
+            "p25": 5613926400.0,
+            "p50": 5613926400.0,
+            "p75": 5613926400.0,
+            "p90": 5613926400.0,
+            "p95": 5613926400.0,
+            "p99": 5613926400.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "fixed",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 5613926400.0,
+            "min": 5613926400.0,
+            "max": 5613926400.0,
+            "std": 0.0,
+            "p1": 5613926400.0,
+            "p5": 5613926400.0,
+            "p10": 5613926400.0,
+            "p25": 5613926400.0,
+            "p50": 5613926400.0,
+            "p75": 5613926400.0,
+            "p90": 5613926400.0,
+            "p95": 5613926400.0,
+            "p99": 5613926400.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "fixed",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "hot_kv",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 1107558400.0,
+            "min": 1107558400.0,
+            "max": 1107558400.0,
+            "std": 0.0,
+            "p1": 1107558400.0,
+            "p5": 1107558400.0,
+            "p10": 1107558400.0,
+            "p25": 1107558400.0,
+            "p50": 1107558400.0,
+            "p75": 1107558400.0,
+            "p90": 1107558400.0,
+            "p95": 1107558400.0,
+            "p99": 1107558400.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "hot_kv",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 28000470.29726516,
+            "min": 0.0,
+            "max": 511180800.0,
+            "std": 116320028.50081867,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 511180800.0,
+            "p99": 511180800.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "hot_kv",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 28000470.29726516,
+            "min": 0.0,
+            "max": 511180800.0,
+            "std": 116320028.50081867,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 511180800.0,
+            "p99": 511180800.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 1366656105.9310346,
+            "min": 547880960.0,
+            "max": 2537553920.0,
+            "std": 559765932.3467531,
+            "p1": 547880960.0,
+            "p5": 638320640.0,
+            "p10": 638320640.0,
+            "p25": 819200000.0,
+            "p50": 1361838080.0,
+            "p75": 1941176320.0,
+            "p90": 2085355520.0,
+            "p95": 2266234880.0,
+            "p99": 2537553920.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 1366656105.9310346,
+            "min": 547880960.0,
+            "max": 2537553920.0,
+            "std": 559765932.3467531,
+            "p1": 547880960.0,
+            "p5": 638320640.0,
+            "p10": 638320640.0,
+            "p25": 819200000.0,
+            "p50": 1361838080.0,
+            "p75": 1941176320.0,
+            "p90": 2085355520.0,
+            "p95": 2266234880.0,
+            "p99": 2537553920.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv_staging",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv_staging",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv_staging",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "state_staging",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 20709376.0,
+            "min": 20709376.0,
+            "max": 20709376.0,
+            "std": 0.0,
+            "p1": 20709376.0,
+            "p5": 20709376.0,
+            "p10": 20709376.0,
+            "p25": 20709376.0,
+            "p50": 20709376.0,
+            "p75": 20709376.0,
+            "p90": 20709376.0,
+            "p95": 20709376.0,
+            "p99": 20709376.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "state_staging",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 20709376.0,
+            "min": 20709376.0,
+            "max": 20709376.0,
+            "std": 0.0,
+            "p1": 20709376.0,
+            "p5": 20709376.0,
+            "p10": 20709376.0,
+            "p25": 20709376.0,
+            "p50": 20709376.0,
+            "p75": 20709376.0,
+            "p90": 20709376.0,
+            "p95": 20709376.0,
+            "p99": 20709376.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "state_staging",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 20709376.0,
+            "min": 20709376.0,
+            "max": 20709376.0,
+            "std": 0.0,
+            "p1": 20709376.0,
+            "p5": 20709376.0,
+            "p10": 20709376.0,
+            "p25": 20709376.0,
+            "p50": 20709376.0,
+            "p75": 20709376.0,
+            "p90": 20709376.0,
+            "p95": 20709376.0,
+            "p99": 20709376.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "states",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 554906824.4166468,
+            "min": 162660352.0,
+            "max": 899153920.0,
+            "std": 163611862.520668,
+            "p1": 204079104.0,
+            "p5": 224788480.0,
+            "p10": 286916608.0,
+            "p25": 487981056.0,
+            "p50": 487981056.0,
+            "p75": 671350784.0,
+            "p90": 795607040.0,
+            "p95": 816316416.0,
+            "p99": 837025792.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "states",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 554906824.4166468,
+            "min": 162660352.0,
+            "max": 899153920.0,
+            "std": 163611862.520668,
+            "p1": 204079104.0,
+            "p5": 224788480.0,
+            "p10": 286916608.0,
+            "p25": 487981056.0,
+            "p50": 487981056.0,
+            "p75": 671350784.0,
+            "p90": 795607040.0,
+            "p95": 816316416.0,
+            "p99": 837025792.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "states",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "vision_arena",
+            "measure": "cap"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "vision_arena",
+            "measure": "current"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "vision_arena",
+            "measure": "floor"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_memory_account_grows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "embeddings"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "experts"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "fixed"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "hot_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv_staging"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "state_staging"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "states"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "vision_arena"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_memory_account_shrinks": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "embeddings"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "experts"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "fixed"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "hot_kv"
+          },
+          "stats": {
+            "total": 6.0,
+            "rate": 0.0014243445960708358
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "kv_staging"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "state_staging"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "states"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "account": "vision_arena"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_memory_claims_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 68883349.25723346,
+            "min": 0.0,
+            "max": 322830336.0,
+            "std": 75109196.1957447,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 141950976.0,
+            "p90": 141950976.0,
+            "p95": 141950976.0,
+            "p99": 283901952.0
+          }
+        }
+      ]
+    },
+    "splash_memory_claims_waiting": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.48592944906856916,
+            "min": 0.0,
+            "max": 3.0,
+            "std": 0.5308952143798927,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 2.0
+          }
+        }
+      ]
+    },
+    "splash_memory_current_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 23614470664.644947,
+            "min": 22874046464.0,
+            "max": 24706170880.0,
+            "std": 519130550.75292116,
+            "p1": 22915465216.0,
+            "p5": 23029104640.0,
+            "p10": 23065018368.0,
+            "p25": 23168565248.0,
+            "p50": 23514726400.0,
+            "p75": 24127094784.0,
+            "p90": 24419123200.0,
+            "p95": 24615731200.0,
+            "p99": 24706170880.0
+          }
+        }
+      ]
+    },
+    "splash_memory_denied_reservations": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 108338.0,
+            "rate": 25.718440808187037
+          }
+        }
+      ]
+    },
+    "splash_memory_headroom_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1100151015.3550534,
+            "min": 8450800.0,
+            "max": 1840575216.0,
+            "std": 519130550.75292116,
+            "p1": 8450800.0,
+            "p5": 98890480.0,
+            "p10": 295498480.0,
+            "p25": 587526896.0,
+            "p50": 1199895280.0,
+            "p75": 1546056432.0,
+            "p90": 1649603312.0,
+            "p95": 1685517040.0,
+            "p99": 1799156464.0
+          }
+        }
+      ]
+    },
+    "splash_memory_limit_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 25726861312.0,
+            "min": 25726861312.0,
+            "max": 25726861312.0,
+            "std": 0.0,
+            "p1": 25726861312.0,
+            "p5": 25726861312.0,
+            "p10": 25726861312.0,
+            "p25": 25726861312.0,
+            "p50": 25726861312.0,
+            "p75": 25726861312.0,
+            "p90": 25726861312.0,
+            "p95": 25726861312.0,
+            "p99": 25726861312.0
+          }
+        }
+      ]
+    },
+    "splash_memory_owed_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_memory_owed_transfers": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_memory_peak_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 24499782248.91637,
+            "min": 24367611904.0,
+            "max": 24706170880.0,
+            "std": 148333749.1524123,
+            "p1": 24367611904.0,
+            "p5": 24367611904.0,
+            "p10": 24367611904.0,
+            "p25": 24367611904.0,
+            "p50": 24419123200.0,
+            "p75": 24706170880.0,
+            "p90": 24706170880.0,
+            "p95": 24706170880.0,
+            "p99": 24706170880.0
+          }
+        }
+      ]
+    },
+    "splash_memory_pressure": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "critical"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "normal"
+          },
+          "stats": {
+            "avg": 0.33840665873959574,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.4731863704668065,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "warning"
+          },
+          "stats": {
+            "avg": 0.6615933412604043,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.4731863704668065,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_metal_failures": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_metal_healthy": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_native_queue_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 2046.6936280000002,
+            "avg": 22.99655761797753,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 0.4858661681424023,
+            "p1_estimate": 0.007899730843369803,
+            "p5_estimate": 0.026841058092310407,
+            "p10_estimate": 0.02940905809231151,
+            "p25_estimate": 0.03711305809231481,
+            "p50_estimate": 0.04935033081958329,
+            "p75_estimate": 13.665661919192594,
+            "p90_estimate": 56.322217921695376,
+            "p95_estimate": 134.77058213741282,
+            "p99_estimate": 296.3663368049041
+          },
+          "buckets": {
+            "0.001": 1,
+            "0.005": 1,
+            "0.01": 2,
+            "0.025": 3,
+            "0.05": 47,
+            "0.1": 51,
+            "0.25": 54,
+            "0.5": 54,
+            "1": 56,
+            "2.5": 59,
+            "5": 61,
+            "10": 63,
+            "30": 75,
+            "60": 81,
+            "120": 84,
+            "300": 88,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_output_interval_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 243032,
+            "sum": 12530.373774669024,
+            "avg": 0.05155853457433188,
+            "count_rate": 57.69355264538123,
+            "sum_rate": 2.9745950287829244,
+            "p1_estimate": 0.023025842501874828,
+            "p5_estimate": 0.02769104769005722,
+            "p10_estimate": 0.03106645932046325,
+            "p25_estimate": 0.04081206021280345,
+            "p50_estimate": 0.05321864323453901,
+            "p75_estimate": 0.06210871113520817,
+            "p90_estimate": 0.06821156273920272,
+            "p95_estimate": 0.0702458466072009,
+            "p99_estimate": 0.07187327370159945
+          },
+          "buckets": {
+            "0.001": 0,
+            "0.005": 0,
+            "0.01": 1,
+            "0.025": 2811,
+            "0.05": 99870,
+            "0.1": 242611,
+            "0.25": 242848,
+            "0.5": 243021,
+            "1": 243032,
+            "2.5": 243032,
+            "5": 243032,
+            "10": 243032,
+            "30": 243032,
+            "60": 243032,
+            "120": 243032,
+            "300": 243032,
+            "900": 243032,
+            "1800": 243032,
+            "+Inf": 243032
+          }
+        }
+      ]
+    },
+    "splash_prefill_input_tokens": {
+      "type": "counter",
+      "description": "",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 34087.0,
+            "rate": 8.09193904104443
+          }
+        }
+      ]
+    },
+    "splash_prefill_tokens_per_second": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1175.5527036041221,
+            "min": 1139.768433,
+            "max": 1181.80045,
+            "std": 4.351736907612105,
+            "p1": 1155.996242,
+            "p5": 1164.02336,
+            "p10": 1173.648426,
+            "p25": 1175.038968,
+            "p50": 1176.030554,
+            "p75": 1177.514297,
+            "p90": 1179.968401,
+            "p95": 1180.746193,
+            "p99": 1181.4227
+          }
+        }
+      ]
+    },
+    "splash_prefill_wall_milliseconds": {
+      "type": "counter",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 28157.508500000004,
+            "rate": 6.684332511798939
+          }
+        }
+      ]
+    },
+    "splash_preparation_queue_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 0.00023649499780731276,
+            "avg": 2.657247166374301e-06,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 5.6141728687438354e-08,
+            "p1_estimate": 0.0,
+            "p5_estimate": 0.0,
+            "p10_estimate": 0.0,
+            "p25_estimate": 0.0,
+            "p50_estimate": 4.768817240767041e-06,
+            "p75_estimate": 4.768817240767041e-06,
+            "p90_estimate": 4.768817240767041e-06,
+            "p95_estimate": 4.768817240767041e-06,
+            "p99_estimate": 4.768817240767041e-06
+          },
+          "buckets": {
+            "0.001": 89,
+            "0.005": 89,
+            "0.01": 89,
+            "0.025": 89,
+            "0.05": 89,
+            "0.1": 89,
+            "0.25": 89,
+            "0.5": 89,
+            "1": 89,
+            "2.5": 89,
+            "5": 89,
+            "10": 89,
+            "30": 89,
+            "60": 89,
+            "120": 89,
+            "300": 89,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_preparation_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 0.11568641498161014,
+            "avg": 0.0012998473593439342,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 2.7462886669644098e-05,
+            "p1_estimate": 0.00023703973395680937,
+            "p5_estimate": 0.00029189685068741947,
+            "p10_estimate": 0.00036046824660068217,
+            "p25_estimate": 0.0005661824343404701,
+            "p50_estimate": 0.0008278280463565172,
+            "p75_estimate": 0.0013997341337924222,
+            "p90_estimate": 0.003286649733597984,
+            "p95_estimate": 0.00406202672662198,
+            "p99_estimate": 0.005416774838700067
+          },
+          "buckets": {
+            "0.001": 54,
+            "0.005": 86,
+            "0.01": 89,
+            "0.025": 89,
+            "0.05": 89,
+            "0.1": 89,
+            "0.25": 89,
+            "0.5": 89,
+            "1": 89,
+            "2.5": 89,
+            "5": 89,
+            "10": 89,
+            "30": 89,
+            "60": 89,
+            "120": 89,
+            "300": 89,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_ready": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_requests_cancelled": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_requests_completed": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 89.0,
+            "rate": 0.02112777817505073
+          }
+        }
+      ]
+    },
+    "splash_requests_failed": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_requests_submitted": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 89.0,
+            "rate": 0.02112777817505073
+          }
+        }
+      ]
+    },
+    "splash_requests_timed_out": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_response_store_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_response_store_entries": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_bound_cuts": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_contended_prefill_max_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 462.4414983202535,
+            "min": 436.913625,
+            "max": 467.779624,
+            "std": 8.72141135643893,
+            "p1": 436.913625,
+            "p5": 449.950416,
+            "p10": 449.950416,
+            "p25": 449.950416,
+            "p50": 467.779624,
+            "p75": 467.779624,
+            "p90": 467.779624,
+            "p95": 467.779624,
+            "p99": 467.779624
+          }
+        }
+      ]
+    },
+    "splash_scheduler_contended_prefill_p99_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 438.4487514863258,
+            "min": 389.0,
+            "max": 443.0,
+            "std": 9.902556064140677,
+            "p1": 392.0,
+            "p5": 426.0,
+            "p10": 437.0,
+            "p25": 440.0,
+            "p50": 440.0,
+            "p75": 443.0,
+            "p90": 443.0,
+            "p95": 443.0,
+            "p99": 443.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decode_b1": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 23512.0,
+            "rate": 5.581531690469582
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decode_b2": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 1970.0,
+            "rate": 0.46765980904325777
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decode_b3": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 37467.0,
+            "rate": 8.894319830164335
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decode_b4": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 25800.0,
+            "rate": 6.1246817631045944
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decode_batches": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 88749.0,
+            "rate": 21.06819309278177
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decode_gap_target_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 500.0,
+            "min": 500.0,
+            "max": 500.0,
+            "std": 0.0,
+            "p1": 500.0,
+            "p5": 500.0,
+            "p10": 500.0,
+            "p25": 500.0,
+            "p50": 500.0,
+            "p75": 500.0,
+            "p90": 500.0,
+            "p95": 500.0,
+            "p99": 500.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_decoding": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 2.9770907649623464,
+            "min": 0.0,
+            "max": 4.0,
+            "std": 1.0301611056168711,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 3.0,
+            "p50": 3.0,
+            "p75": 4.0,
+            "p90": 4.0,
+            "p95": 4.0,
+            "p99": 4.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_index_page_conflicts": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_prefill_batches": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 87.0,
+            "rate": 0.02065299664302712
+          }
+        }
+      ]
+    },
+    "splash_scheduler_prefill_rows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 34087.0,
+            "rate": 8.09193904104443
+          }
+        }
+      ]
+    },
+    "splash_scheduler_prefilling": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.008640507332540626,
+            "min": 0.0,
+            "max": 3.0,
+            "std": 0.09755947911981261,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_queued": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.016250495441934205,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.12644241454074986,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_replans": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 90.0,
+            "rate": 0.021365168941062537
+          }
+        }
+      ]
+    },
+    "splash_scheduler_waiting_mask": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_waiting_prefix": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_scheduler_waiting_resources": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.4702338485929449,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.4991329735026183,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_state_active_lanes": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 2.9858898137138326,
+            "min": 0.0,
+            "max": 4.0,
+            "std": 1.0313574277985027,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 3.0,
+            "p50": 3.0,
+            "p75": 4.0,
+            "p90": 4.0,
+            "p95": 4.0,
+            "p99": 4.0
+          }
+        }
+      ]
+    },
+    "splash_state_bytes": {
+      "type": "gauge",
+      "description": "",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 92848266.96852952,
+            "min": 20709376.0,
+            "max": 248512512.0,
+            "std": 44038385.53764075,
+            "p1": 20709376.0,
+            "p5": 41418752.0,
+            "p10": 41418752.0,
+            "p25": 62128128.0,
+            "p50": 62128128.0,
+            "p75": 124256256.0,
+            "p90": 165675008.0,
+            "p95": 165675008.0,
+            "p99": 207093760.0
+          }
+        }
+      ]
+    },
+    "splash_state_entries": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 239.4741973840666,
+            "min": 178.0,
+            "max": 273.0,
+            "std": 21.29234204991432,
+            "p1": 191.0,
+            "p5": 205.0,
+            "p10": 209.0,
+            "p25": 221.0,
+            "p50": 240.0,
+            "p75": 252.0,
+            "p90": 270.0,
+            "p95": 270.0,
+            "p99": 270.0
+          }
+        }
+      ]
+    },
+    "splash_state_evictions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 241.0,
+            "rate": 0.05721117460884524
+          }
+        }
+      ]
+    },
+    "splash_state_in_use": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 2.9770907649623464,
+            "min": 0.0,
+            "max": 4.0,
+            "std": 1.0301611056168711,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 3.0,
+            "p50": 3.0,
+            "p75": 4.0,
+            "p90": 4.0,
+            "p95": 4.0,
+            "p99": 4.0
+          }
+        }
+      ]
+    },
+    "splash_state_in_use_evictions": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_state_pinned": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 0.00015854141894569956,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.012590824050021912,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_state_publications": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 7375.0,
+            "rate": 1.750756899337069
+          }
+        }
+      ]
+    },
+    "splash_streamed_experts_chunks": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "splash_streamed_experts_regrows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_streamed_experts_shrinks": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_target_prefill_rows": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "total": 34087.0,
+            "rate": 8.09193904104443
+          }
+        }
+      ]
+    },
+    "splash_template_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 0.019023456021386664,
+            "avg": 0.0002137466968695131,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 4.515992797108883e-06,
+            "p1_estimate": 0.0,
+            "p5_estimate": 1.086994793824353e-05,
+            "p10_estimate": 3.2004452797251564e-05,
+            "p25_estimate": 9.540796737427567e-05,
+            "p50_estimate": 0.00020108049166931585,
+            "p75_estimate": 0.0003318039551380795,
+            "p90_estimate": 0.00041023803321933765,
+            "p95_estimate": 0.00043638272591309035,
+            "p99_estimate": 0.00045729848006809256
+          },
+          "buckets": {
+            "0.001": 89,
+            "0.005": 89,
+            "0.01": 89,
+            "0.025": 89,
+            "0.05": 89,
+            "0.1": 89,
+            "0.25": 89,
+            "0.5": 89,
+            "1": 89,
+            "2.5": 89,
+            "5": 89,
+            "10": 89,
+            "30": 89,
+            "60": 89,
+            "120": 89,
+            "300": 89,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_thermal_state": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "critical"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "fair"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "nominal"
+          },
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "state": "serious"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "splash_tokenization_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 0.07738354301545769,
+            "avg": 0.0008694780114096369,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 1.837013855314704e-05,
+            "p1_estimate": 0.0,
+            "p5_estimate": 2.434141038070326e-05,
+            "p10_estimate": 8.319740823377301e-05,
+            "p25_estimate": 0.0002597654017929824,
+            "p50_estimate": 0.0005713230626668285,
+            "p75_estimate": 0.0009056145019729081,
+            "p90_estimate": 0.002067733061162559,
+            "p95_estimate": 0.0033764639057574024,
+            "p99_estimate": 0.005110303410601343
+          },
+          "buckets": {
+            "0.001": 70,
+            "0.005": 87,
+            "0.01": 89,
+            "0.025": 89,
+            "0.05": 89,
+            "0.1": 89,
+            "0.25": 89,
+            "0.5": 89,
+            "1": 89,
+            "2.5": 89,
+            "5": 89,
+            "10": 89,
+            "30": 89,
+            "60": 89,
+            "120": 89,
+            "300": 89,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    },
+    "splash_tool_calls_rejected": {
+      "type": "counter",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "reason": "cut"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "labels": {
+            "reason": "invalid_arguments"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "splash_transport_pending": {
+      "type": "gauge",
+      "description": "",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 3.472294887039239,
+            "min": 0.0,
+            "max": 4.0,
+            "std": 1.1390577673470959,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 4.0,
+            "p50": 4.0,
+            "p75": 4.0,
+            "p90": 4.0,
+            "p95": 4.0,
+            "p99": 4.0
+          }
+        }
+      ]
+    },
+    "splash_ttft_p50_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 287.8890429292905,
+            "min": 268.459709,
+            "max": 305.278542,
+            "std": 10.49158430879852,
+            "p1": 270.99886138,
+            "p5": 274.697042,
+            "p10": 275.474792,
+            "p25": 278.479084,
+            "p50": 283.588375,
+            "p75": 293.850291,
+            "p90": 305.278542,
+            "p95": 305.278542,
+            "p99": 305.278542
+          }
+        }
+      ]
+    },
+    "splash_ttft_p95_milliseconds": {
+      "type": "gauge",
+      "description": "",
+      "unit": "milliseconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "avg": 11293.597506428381,
+            "min": 1287.248042,
+            "max": 37717.46513,
+            "std": 13708.05044694817,
+            "p1": 1414.189291,
+            "p5": 1414.189291,
+            "p10": 1414.189291,
+            "p25": 1521.074625,
+            "p50": 2476.25225,
+            "p75": 12800.46475,
+            "p90": 37717.46513,
+            "p95": 37717.46513,
+            "p99": 37717.46513
+          }
+        }
+      ]
+    },
+    "splash_upload_seconds": {
+      "type": "histogram",
+      "description": "",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:8000/metrics",
+          "stats": {
+            "count": 89,
+            "sum": 0.005332454005838372,
+            "avg": 5.991521354874575e-05,
+            "count_rate": 0.02112777817505073,
+            "sum_rate": 1.2658753411686945e-06,
+            "p1_estimate": 0.0,
+            "p5_estimate": 3.261548201930554e-07,
+            "p10_estimate": 5.93174236475756e-06,
+            "p25_estimate": 2.370434503539675e-05,
+            "p50_estimate": 5.3325349486462063e-05,
+            "p75_estimate": 9.597964063848845e-05,
+            "p90_estimate": 0.00012157221532970428,
+            "p95_estimate": 0.00013010307356010957,
+            "p99_estimate": 0.0001369277601444338
+          },
+          "buckets": {
+            "0.001": 89,
+            "0.005": 89,
+            "0.01": 89,
+            "0.025": 89,
+            "0.05": 89,
+            "0.1": 89,
+            "0.25": 89,
+            "0.5": 89,
+            "1": 89,
+            "2.5": 89,
+            "5": 89,
+            "10": 89,
+            "30": 89,
+            "60": 89,
+            "120": 89,
+            "300": 89,
+            "900": 89,
+            "1800": 89,
+            "+Inf": 89
+          }
+        }
+      ]
+    }
+  },
+  "input_config": {
+    "models": {
+      "items": [
+        {
+          "name": "mlx-community/Qwen4-35B-A3B-4bit"
+        }
+      ]
+    },
+    "endpoint": {
+      "urls": [
+        "http://127.0.0.1:8000"
+      ],
+      "type": "chat",
+      "streaming": true,
+      "extra": {
+        "cache_salt": "B3293B20-B7E8-4962-BC7D-B213726FE97C-c4"
+      }
+    },
+    "datasets": [
+      {
+        "name": "main",
+        "type": "public",
+        "dataset": "speed_bench_coding"
+      }
+    ],
+    "phases": [
+      {
+        "name": "profiling",
+        "kind": "profiling",
+        "type": "concurrency",
+        "sessions": "all",
+        "concurrency": 4
+      }
+    ],
+    "artifacts": {
+      "dir": "runs/coding/c4",
+      "auto_plot": false,
+      "plot_required": false
+    },
+    "tokenizer": {},
+    "gpu_telemetry": {
+      "enabled": true
+    },
+    "server_metrics": {
+      "enabled": true,
+      "urls": [],
+      "formats": [
+        "json",
+        "csv"
+      ]
+    },
+    "network_latency": {
+      "enabled": false
+    },
+    "otel": {},
+    "mlflow": {},
+    "wandb": {}
+  }
+}

@@ -1,0 +1,7 @@
+dataset,concurrency,completed_requests,request_error_rate_pct,duration_s,prefill_server_tok_s,decode_per_request_mean_tok_s,decode_per_request_p5_tok_s,decode_per_request_p50_tok_s,decode_per_request_p95_tok_s,aggregate_output_tok_s,ttft_p50_ms,ttft_p95_ms,first_answer_token_p50_ms,prompt_cache_read_pct,mean_completion_tokens,mean_reasoning_tokens
+speed_bench_coding,1,89,0.0,7128.838,1206.482,133.425,111.464,133.022,154.313,121.788,250.409,881.323,5981.14,0.819,9757.247,8773.629
+speed_bench_coding,2,89,0.0,5313.799,1111.916,93.984,72.843,93.16,121.579,159.448,289.904,2061.989,9665.832,0.849,9522.596,8569.652
+speed_bench_coding,4,89,0.0,4207.918,1210.583,64.351,48.016,63.079,80.747,188.493,749.242,161321.061,24135.775,0.838,8914.472,7957.966
+speed_bench_rag,1,105,0.0,1033.716,1487.192,120.347,93.056,119.892,153.986,106.044,530.522,2054.162,2096.499,35.18,1046.181,562.362
+speed_bench_rag,2,105,0.0,671.156,1568.347,84.347,56.996,83.945,111.931,144.115,530.019,2519.412,2932.17,34.808,923.267,435.19
+speed_bench_rag,4,105,0.0,618.59,1527.139,62.7,37.941,57.296,117.849,172.638,702.986,6885.699,4387.689,35.819,1019.19,539.476
